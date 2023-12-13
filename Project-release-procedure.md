@@ -1,4 +1,4 @@
-Instructions for releasing a new version of `ironjacamar`:
+Instructions for releasing a new version of `openjdk-orb`:
 
 ### Prepare and perform the artifact deployment in local repo
 # make sure local repo is up to date and clean
